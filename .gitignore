@@ -37,3 +37,4 @@ Out
 Source/ipch
 Source/ReadSSG/Debug
 *.aps
+/Source/ReadSSGConsole/x64
